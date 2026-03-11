@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard do Gideão - Criação de Vídeos (Caminhões)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .copy-btn {
+            transition: all 0.2s ease;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-slate-900 text-white py-12 px-6 shadow-lg">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between">
+            <div class="mb-6 md:mb-0">
+                <h1 class="text-3xl md:text-4xl font-bold mb-2 flex items-center gap-3">
+                    <i data-lucide="bot" class="w-10 h-10 text-blue-400"></i>
+                    Dashboard do Gideão
+                </h1>
+                <p class="text-slate-300 text-lg max-w-2xl">
+                    Seu diretor de marketing e roteirista particular. Copie e cole os comandos abaixo, adapte para o seu cenário e extraia os melhores roteiros de vídeos para sua loja de caminhões.
+                </p>
+            </div>
+            <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 max-w-sm">
+                <div class="flex items-start gap-3">
+                    <i data-lucide="lightbulb" class="w-6 h-6 text-yellow-400 flex-shrink-0 mt-1"></i>
+                    <p class="text-sm text-slate-300">
+                        <strong class="text-white">Dica de Ouro:</strong> Quanto mais detalhes você der (ano, tração, tipo de implemento, estado dos pneus, financiamento), mais focado em vendas sairá o seu roteiro!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow p-6 md:p-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Category 1 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col h-full">
+                <div class="bg-blue-50 border-b border-blue-100 p-4 flex items-center gap-3">
+                    <div class="bg-blue-500 text-white p-2 rounded-lg">
+                        <i data-lucide="truck" class="w-5 h-5"></i>
+                    </div>
+                    <h2 class="font-bold text-lg text-blue-900">1. Apresentação (Estoque)</h2>
+                </div>
+                <div class="p-5 flex-grow space-y-6">
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Cavalo Mecânico (Pesado)</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2 relative">
+                            "Gideão, crie um roteiro de vídeo de 1 minuto (para Reels) para um [Marca/Modelo, ex: Volvo FH 540] que chegou na loja. Foque na força do motor, tração [ex: 6x4], conforto da cabine cama para viagens longas e economia de diesel. Inclua sugestões de ângulos de câmera."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Caminhão Leve / VUC (Urbano)</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, me dê um roteiro de vídeo focado em autônomos e empresas de distribuição urbana para vender um [Marca/Modelo, ex: VW Delivery 9.170]. Destaque a agilidade no trânsito, capacidade de carga no baú e custo-benefício. Crie um gancho forte para o início."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Truck / Bitruck (Semipesado)</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, preciso de um roteiro detalhado para apresentar um [Marca/Modelo, ex: Scania P360] trucado ou bitruck. Quero focar na versatilidade para diversas carrocerias, chassi reforçado e durabilidade. Qual a melhor Chamada para Ação (CTA) para frotistas?"
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 2 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col h-full">
+                <div class="bg-orange-50 border-b border-orange-100 p-4 flex items-center gap-3">
+                    <div class="bg-orange-500 text-white p-2 rounded-lg">
+                        <i data-lucide="zap" class="w-5 h-5"></i>
+                    </div>
+                    <h2 class="font-bold text-lg text-orange-900">2. Campanhas e Ofertas</h2>
+                </div>
+                <div class="p-5 flex-grow space-y-6">
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Feirão do Caminhoneiro</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, escreva um roteiro de vídeo chamativo para o nosso 'Feirão do Caminhoneiro'. O foco principal será 'Aprovação Facilitada para Autônomos' e '1ª Parcela para 60 dias'. O vídeo precisa passar muita energia."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Oferta Relâmpago</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, crie um roteiro curto para os Stories do Instagram anunciando uma oferta relâmpago: na compra de qualquer caminhão hoje, o cliente ganha a transferência grátis e o tanque cheio."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Captação / Renova Frota</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, faça um roteiro de vídeo convidando caminhoneiros e frotistas a venderem ou trocarem seus caminhões na nossa loja. Destaque que avaliamos bem o implemento (baú/caçamba) e fazemos o PIX na hora."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 3 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col h-full">
+                <div class="bg-emerald-50 border-b border-emerald-100 p-4 flex items-center gap-3">
+                    <div class="bg-emerald-500 text-white p-2 rounded-lg">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <h2 class="font-bold text-lg text-emerald-900">3. Autoridade e Confiança</h2>
+                </div>
+                <div class="p-5 flex-grow space-y-6">
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Garantia Motor e Caixa</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, crie um roteiro de vídeo explicando de forma simples por que todos os nossos caminhões têm laudo cautelar aprovado e garantia estrutural de motor, caixa e diferencial. Mostre como isso protege o investimento do motorista."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Entrega das Chaves</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, me dê um roteiro de perguntas para eu fazer ao meu cliente (caminhoneiro ou dono de transportadora) na hora de gravar o vídeo de 'Entrega das Chaves', para que o depoimento fique natural e mostre que somos parceiros do negócio dele."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Dicas para o Cliente</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, me dê um roteiro de vídeo com '3 dicas para não ter dor de cabeça ao comprar um caminhão seminovo'. O objetivo é mostrar a transparência da nossa loja e que entendemos de pesados."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 4 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col h-full">
+                <div class="bg-purple-50 border-b border-purple-100 p-4 flex items-center gap-3">
+                    <div class="bg-purple-500 text-white p-2 rounded-lg">
+                        <i data-lucide="video" class="w-5 h-5"></i>
+                    </div>
+                    <h2 class="font-bold text-lg text-purple-900">4. Técnicas de Gravação</h2>
+                </div>
+                <div class="p-5 flex-grow space-y-6">
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Ganchos (Primeiros 3s)</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, me dê 10 ideias de 'ganchos' (frases iniciais impactantes) para prender a atenção de caminhoneiros e frotistas em vídeos de venda de caminhões pesados no Instagram e TikTok."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Direção de Arte (Cabine)</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, quais os melhores ângulos e posições de câmera para gravar o interior da cabine de um caminhão, mostrando bem o painel, a cama e a geladeira, fazendo o espaço parecer muito confortável para quem vive na estrada?"
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Chamadas para Ação (CTA)</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, me dê 5 opções de Chamadas para Ação (CTA) irresistíveis para eu falar no final dos meus vídeos, focadas em fazer o autônomo ou frotista clicar no link do WhatsApp para simular o financiamento."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 5 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col h-full">
+                <div class="bg-indigo-50 border-b border-indigo-100 p-4 flex items-center gap-3">
+                    <div class="bg-indigo-500 text-white p-2 rounded-lg">
+                        <i data-lucide="pen-tool" class="w-5 h-5"></i>
+                    </div>
+                    <h2 class="font-bold text-lg text-indigo-900">5. Pós-Produção</h2>
+                </div>
+                <div class="p-5 flex-grow space-y-6">
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Legenda Persuasiva</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, gravei um vídeo apresentando um [Marca/Modelo] ano [Ano], tração [Ex: 6x2], calçado de pneus e com manutenções em dia. Escreva uma legenda persuasiva para o Instagram usando gatilhos mentais e inclua as hashtags corretas para pesados."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                    <!-- Prompt Item -->
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1 text-sm">Roteiro para Anúncio</h3>
+                        <div class="bg-gray-50 text-sm p-3 rounded-lg border border-gray-200 text-gray-600 mb-2">
+                            "Gideão, pegue o roteiro do [Modelo do Caminhão] e adapte ele para ser um anúncio de tráfego pago (Facebook/Instagram Ads) de no máximo 30 segundos, focado em clique para o WhatsApp da loja."
+                        </div>
+                        <button onclick="copyPrompt(this)" class="copy-btn w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium py-2 rounded-lg text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Copiar Prompt
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Notification Toast (Hidden by default) -->
+    <div id="toast" class="fixed bottom-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg flex items-center gap-3 transform translate-y-20 opacity-0 transition-all duration-300">
+        <i data-lucide="check-circle" class="w-5 h-5"></i>
+        <span class="font-medium">Prompt copiado com sucesso!</span>
+    </div>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Copy Function
+        function copyPrompt(buttonElement) {
+            // Find the prompt text div right before the button
+            const promptTextElement = buttonElement.previousElementSibling;
+            const textToCopy = promptTextElement.innerText.replace(/"/g, '').trim(); // Remove quotes for cleaner copying
+
+            // Logic to copy text
+            const copyUsingExecCommand = () => {
+                const textArea = document.createElement("textarea");
+                textArea.value = textToCopy;
+                document.body.appendChild(textArea);
+                textArea.select();
+                try {
+                    document.execCommand('copy');
+                    showSuccess(buttonElement);
+                } catch (err) {
+                    console.error('Falha ao copiar', err);
+                    alert("Não foi possível copiar o texto automaticamente.");
+                }
+                document.body.removeChild(textArea);
+            };
+
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(textToCopy)
+                    .then(() => showSuccess(buttonElement))
+                    .catch(() => copyUsingExecCommand()); // Fallback
+            } else {
+                copyUsingExecCommand(); // Fallback for iframes/http
+            }
+        }
+
+        // UI Feedback Function
+        function showSuccess(buttonElement) {
+            // Button Feedback
+            const originalHTML = buttonElement.innerHTML;
+            buttonElement.innerHTML = '<i data-lucide="check" class="w-4 h-4"></i> Copiado!';
+            buttonElement.classList.replace('bg-slate-100', 'bg-green-100');
+            buttonElement.classList.replace('hover:bg-slate-200', 'hover:bg-green-200');
+            buttonElement.classList.replace('text-slate-700', 'text-green-700');
+            lucide.createIcons();
+
+            // Toast Feedback
+            const toast = document.getElementById('toast');
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            
+            setTimeout(() => {
+                // Revert Button
+                buttonElement.innerHTML = originalHTML;
+                buttonElement.classList.replace('bg-green-100', 'bg-slate-100');
+                buttonElement.classList.replace('hover:bg-green-200', 'hover:bg-slate-200');
+                buttonElement.classList.replace('text-green-700', 'text-slate-700');
+                lucide.createIcons();
+                
+                // Hide Toast
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
